@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    background-color: #7D3E1A;
+      color: #DED7CC;
+}
+.container-header{
+    display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.header-h1{
+    color: #DED7CC;
+     font-family: 'Inknut Antiqua';
+}
+.font-li{
+    color: #DED7CC;
+    font-style: 'Bold';
+    font-size: 30px;
+    font-family: 'Inknut Antiqua';
+    text-decoration: none;
+}
+.container-main{
+    background-color: #272B33;
+}
+.container-footer{
+    font-family: 'Inknut Antiqua';
+    background-color: #272B33;
+     display: flex;
+    justify-content: space-between;
+    color: #DED7CC;}
+.footer-h1{
+     font-family: 'Inknut Antiqua';
+}
+.footer-bottom{
+    text-align: center;
+    background-color: #272B33;
+    color: #DED7CC;
+    font-family: 'Inknut Antiqua';
+    font-size: 24px;
+}
